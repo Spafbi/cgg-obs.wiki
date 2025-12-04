@@ -42,6 +42,7 @@ This tool provides a simple graphical interface to download and install OBS Stud
 
 </details>
 
+### Plugins
 <details>
 <summary><strong>Bundled plugins</strong></summary>
 
