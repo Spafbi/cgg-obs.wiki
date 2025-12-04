@@ -1,8 +1,6 @@
-# Chaotic Good Gaming OBS Studio Installer
-
 A Python 3.13 application with a Qt6 GUI for downloading and installing OBS Studio and a curated set of plugins on Windows.
 
-<img src="screenshots/main.png" alt="Screenshot of the CGG OBS Studio Installer" width="600px"/>
+<img src="https://github.com/Spafbi/cgg-obs/blob/main/screenshots/main.png" alt="Screenshot of the CGG OBS Studio Installer" width="600px"/>
 
 ## Overview
 
