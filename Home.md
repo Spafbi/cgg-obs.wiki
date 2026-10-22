@@ -50,17 +50,21 @@ This tool provides a simple graphical interface to download and install OBS Stud
 - Advanced Scene Switcher
 - Background Removal / Portrait Segmentation / Virtual Green-screen
 - Blur
+- Distro AV
 - Gradient Source
 - Move Transition
 - Multiple RTMP outputs plugin
 - Retro Effects
 - Scene as Transition
 - Shaderfilter
+- Shadertastic
 - Source Clone
 - Source Defaults
+- Source Record
+- Source Switcher
+- Transition Table
 - xObsAsyncImageSource
 - xObsBrowserAutoRefresh
-
 </details>
 
 ## Using the pre-built release
